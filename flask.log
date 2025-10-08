@@ -1,0 +1,28 @@
+nohup: ignoring input
+✅ Database URI set successfully
+ * Serving Flask app 'aap'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 116-669-743
+127.0.0.1 - - [08/Oct/2025 06:09:17] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [08/Oct/2025 06:09:17] "GET /static/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [08/Oct/2025 06:09:17] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+127.0.0.1 - - [08/Oct/2025 06:09:28] "[32mPOST / HTTP/1.1[0m" 302 -
+127.0.0.1 - - [08/Oct/2025 06:09:28] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [08/Oct/2025 06:09:28] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [08/Oct/2025 06:09:41] "[32mPOST / HTTP/1.1[0m" 302 -
+127.0.0.1 - - [08/Oct/2025 06:09:41] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [08/Oct/2025 06:09:41] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [08/Oct/2025 06:09:49] "[32mPOST / HTTP/1.1[0m" 302 -
+127.0.0.1 - - [08/Oct/2025 06:09:49] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [08/Oct/2025 06:09:49] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [08/Oct/2025 06:10:11] "[32mPOST / HTTP/1.1[0m" 302 -
+127.0.0.1 - - [08/Oct/2025 06:10:11] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [08/Oct/2025 06:10:11] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+127.0.0.1 - - [08/Oct/2025 06:10:24] "[32mPOST / HTTP/1.1[0m" 302 -
+127.0.0.1 - - [08/Oct/2025 06:10:24] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [08/Oct/2025 06:10:24] "[36mGET /static/style.css HTTP/1.1[0m" 304 -

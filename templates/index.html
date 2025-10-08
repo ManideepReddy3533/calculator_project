@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<head>
+    <title>Calculator App</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+
+
+    <title>Calculator App</title>
+</head>
+<body>
+    <h1>Calculator</h1>
+    <form method="POST">
+        <input type="number" step="any" name="num1" placeholder="Number 1" required>
+        <input type="number" step="any" name="num2" placeholder="Number 2" required>
+        <select name="operation" required>
+            <option value="add">+</option>
+            <option value="sub">-</option>
+            <option value="mul">*</option>
+            <option value="div">/</option>
+        </select>
+        <button type="submit">Calculate</button>
+    </form>
+
+    <h2>Past Calculations</h2>
+    <ul>
+        {% for calc in calculations %}
+            <li>{{ calc.num1 }} {{ calc.operation }} {{ calc.num2 }} = {{ calc.result }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
